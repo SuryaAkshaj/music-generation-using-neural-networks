@@ -1,0 +1,9 @@
+tensorflow>=2.10,<3.0
+music21>=7.1
+numpy>=1.23
+pandas>=1.4
+tqdm
+pyyaml
+soundfile
+mido
+pretty_midi>=0.2.10

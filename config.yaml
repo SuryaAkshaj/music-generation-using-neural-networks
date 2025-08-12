@@ -1,0 +1,25 @@
+data:
+  midi_dir: "./data/midi"
+  sequence_length: 64
+  step: 1
+
+model:
+  embedding_dim: 128
+  rnn_units: 512
+  rnn_layers: 2
+  dropout: 0.3
+
+train:
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.001
+  checkpoint_dir: "./checkpoints"
+  log_dir: "./logs"
+
+generate:
+  length: 500
+  temperature: 1.0
+  seed_sequence: null   # optional path to a seed midi or comma-separated tokens
+  output_midi: "./generated.mid"
+  soundfont: "/usr/share/sounds/sf2/FluidR3_GM.sf2"  # change to your SF2 path
+  output_wav: "./generated.wav"
